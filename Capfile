@@ -1,3 +1,4 @@
+require 'stringio'
 # Load DSL and Setup Up Stages
 require 'capistrano/setup'
 
@@ -30,6 +31,7 @@ require 'capistrano/rails/assets'
 require 'capistrano/puma'
 install_plugin Capistrano::Puma
 # install_plugin Capistrano::Puma::Nginx 
+install_plugin Capistrano::Puma::Systemd
 
 # Load the SCM plugin appropriate to your project:
 #
